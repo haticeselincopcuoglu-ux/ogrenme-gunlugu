@@ -3,4 +3,5 @@ Bu depoyu derste ve çalışmalarımda gördüklerimi not alıp öğrenmek , ö�
 
 ## Notlar
 | Tarih | Konu | Not dosyası |
-|---|---|---|
+|---|---|---|                                                                             
+| 20.12.2026 | C++ Döngüler | [cpp/dongu.md](cpp/dongu.md) |
